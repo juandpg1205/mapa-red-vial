@@ -1,0 +1,9 @@
+# Copias de seguridad de la reduccion de tamano (no se publican)
+data_original/
+*.bak
+
+# Archivos temporales de Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.tmp
